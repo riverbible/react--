@@ -1,0 +1,16 @@
+.list li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 4px 0;
+}
+
+.list span {
+  cursor: pointer;
+}
+
+/* 완료한 할 일: 가운데 줄 + 회색 */
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
